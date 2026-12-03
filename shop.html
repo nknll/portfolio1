@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museumsshop — Atelier Lumen</title>
+  <meta name="description" content="Originale aus der Ausstellung — direkt kaufbar.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html"><span class="star">✦</span>Atelier Lumen</a>
+      <nav class="main-nav">
+        <a href="index.html">Start</a>
+        <a href="museum.html">Museum</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="about.html">Über mich</a>
+        <a href="contact.html">Kontakt</a>
+        <a href="#warenkorb" class="cart-link">Warenkorb <span class="cart-count" style="display:none">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <p class="eyebrow">Museumsshop</p>
+    <h1>Originale aus der Ausstellung</h1>
+    <p class="lead">Jedes Werk im Korridor ist hier kaufbar. Klicken Sie auf ein Bild für Details —
+      der Warenkorb speichert lokal in Ihrem Browser.</p>
+
+    <section class="block" id="werke">
+      <div class="shop-filters" id="shopFilters"></div>
+      <div class="shop-layout">
+        <div class="product-grid" id="productGrid"></div>
+
+        <aside class="cart-panel" id="warenkorb" aria-label="Warenkorb">
+          <h3>Warenkorb</h3>
+          <p class="cart-empty" id="cartEmpty">Ihr Warenkorb ist noch leer.</p>
+          <ul class="cart-items" id="cartItems"></ul>
+          <div class="cart-total"><span>Zwischensumme</span><strong id="cartTotal">0 €</strong></div>
+          <p class="cart-note">inkl. MwSt., zzgl. Versand — Demo-Shop ohne echte Zahlung.</p>
+          <button class="btn primary" id="checkoutBtn" style="display:none; width:100%">Zur Kasse (Demo)</button>
+          <div class="form-success" id="checkoutMsg">
+            ✓ Vielen Dank! Dies ist eine Demo-Bestellung — es wurde nichts abgebucht.
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="shopLightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" aria-label="Schließen" onclick="this.parentElement.classList.remove('open')">×</button>
+    <div class="lightbox-card" id="shopLightboxCard"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© 2025 Atelier Lumen — Alle Werke urheberrechtlich geschützt.</span>
+      <span>
+        <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
+        <a href="datenschutz.html">Datenschutz</a> &nbsp;·&nbsp;
+        <a href="contact.html">Kontakt</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="js/artworks.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt — Atelier Lumen</title>
+  <meta name="description" content="Kontakt, Anfragen zu Werken und Aufträgen.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html"><span class="star">✦</span>Atelier Lumen</a>
+      <nav class="main-nav">
+        <a href="index.html">Start</a>
+        <a href="museum.html">Museum</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">Über mich</a>
+        <a href="contact.html" class="active">Kontakt</a>
+        <a href="shop.html#warenkorb" class="cart-link">Warenkorb <span class="cart-count" style="display:none">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <p class="eyebrow">Kontakt</p>
+    <h1>Schreiben Sie mir</h1>
+    <p class="lead">Fragen zu einem Werk, Kaufinteresse ohne Shop, Auftragsarbeiten oder
+      Ausstellungsanfragen — ich freue mich über Ihre Nachricht.</p>
+
+    <section class="block contact-grid">
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">E-Mail</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="subject">Betreff</label>
+          <input type="text" id="subject" name="subject" placeholder="z. B. Anfrage zu „Feuermeer“">
+        </div>
+        <div class="field">
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn primary">Nachricht senden</button>
+        <div class="form-success" id="formSuccess">
+          ✓ Danke! (Demo-Formular — für echten Versand später einen Dienst wie Formspree einbinden.)
+        </div>
+      </form>
+
+      <div>
+        <ul class="contact-list">
+          <li><strong>E-Mail</strong>hallo@atelier-lumen.example</li>
+          <li><strong>Atelier</strong>Musterstraße 12, 12345 Musterstadt (nur nach Vereinbarung)</li>
+          <li><strong>Social</strong><a href="#">Instagram</a> · <a href="#">LinkedIn</a></li>
+        </ul>
+        <div class="notice">
+          Diese Angaben sind Platzhalter. Das Formular ist eine Demo: Es versendet noch nichts,
+          zeigt aber, wie die Seite organisiert ist. Für echten Versand einen Formulardienst
+          (z. B. Formspree) oder ein serverseitiges Skript anbinden.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© 2025 Atelier Lumen — Alle Werke urheberrechtlich geschützt.</span>
+      <span>
+        <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
+        <a href="datenschutz.html">Datenschutz</a> &nbsp;·&nbsp;
+        <a href="contact.html">Kontakt</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="js/artworks.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!this.reportValidity()) return;
+      document.getElementById("formSuccess").classList.add("visible");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

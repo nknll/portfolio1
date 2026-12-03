@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museum — Atelier Lumen</title>
+  <meta name="description" content="Begehbarer virtueller Ausstellungskorridor.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="museum-body">
+
+  <div class="museum-scene">
+    <div class="museum-world" id="world">
+      <div class="floor"></div>
+      <div class="ceiling"></div>
+      <div class="wall wall-left" id="wallLeft"></div>
+      <div class="wall wall-right" id="wallRight"></div>
+      <div class="wall wall-end" id="wallEnd"></div>
+    </div>
+  </div>
+
+  <div class="hud-top">
+    <a class="brand" href="index.html"><span class="star">✦</span>Atelier Lumen</a>
+    <nav class="main-nav">
+      <a href="index.html">Start</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">Über mich</a>
+      <a href="contact.html">Kontakt</a>
+    </nav>
+  </div>
+
+  <div class="museum-hud">
+    <div class="hud-hint">
+      Laufen mit <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> oder <kbd>↑</kbd><kbd>↓</kbd>,
+      umsehen mit <kbd>←</kbd><kbd>→</kbd>. Bilder anklicken für Details — am Ende des Korridors
+      geht es durch die goldene Tür in den <strong>Shop</strong>.
+    </div>
+    <div class="touch-controls" aria-label="Touch-Steuerung">
+      <button class="tc-up" data-move="forward" aria-label="Vorwärts">▲</button>
+      <button class="tc-left" data-move="turnLeft" aria-label="Nach links drehen">◀</button>
+      <button class="tc-down" data-move="back" aria-label="Rückwärts">▼</button>
+      <button class="tc-right" data-move="turnRight" aria-label="Nach rechts drehen">▶</button>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lbX" aria-label="Schließen">×</button>
+    <div class="lightbox-card" id="lightboxCard"></div>
+  </div>
+
+  <script src="js/artworks.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/museum.js"></script>
+</body>
+</html>
